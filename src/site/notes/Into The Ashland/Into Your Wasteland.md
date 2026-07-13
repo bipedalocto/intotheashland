@@ -1,0 +1,15 @@
+---
+{"dg-publish":true,"permalink":"/into-the-ashland/into-your-wasteland/","tags":["gardenEntry"],"dg-note-properties":{}}
+---
+
+**망한 땅으로**는 한때 흥성했으나 망해버린 문명이 있었던 땅을 탐험하는 게임입니다. 청동의 시대는 끝나고 철의 시대가 왔습니다. 신화는 끝이 났고 당신은 남겨졌습니다.
+
+세계는 아카이아 멸망 이후의 지중해 세계, 라그나로크 이후의 노르드 세계, 춘추기의 화하 세계 등에 느슨하게 기반하였습니다. 
+
+캐릭터는 빠르게 만들어지고 쉽게 사라집니다. 세계는 관찰과 상호작용을 요구합니다. [[Into The Ashland/PlayerManual/Core Rules#싸움\|싸움]]은 정신없고 잔인합니다. 모험과 성장은 선형적이지 않습니다. 힘은 직접 찾아 쟁취하는 것입니다.
+
+---
+#### 목차
+* [[Into The Ashland/PlayerManual/Guides For Players\|Guides For Players]]
+* [[Into The Ashland/RefereeManual/Guide For Referee\|Guide For Referee]]
+* [[Into The Ashland/Tools/Tools For Game\|Tools For Game]]
